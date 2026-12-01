@@ -1,23 +1,9 @@
-body {  margin: 0;
-  padding: 2rem;
-  font-family:sans-serif;
-  background: #ecf0ef;
-  color: #222;
-  line-height: 1.6;
-}
+body { margin: 0; padding: 2rem; font-family:sans-serif; background: #ed9d35; color: #222; line-height: 1.6; text-align: center;}
 
-h1 {
-  font-size: 2.2rem;
-  margin-bottom: 1rem;
-  color: #ed7a0d;
-}
+h1 {font-size: 2.2rem; margin-bottom: 1rem; color: #e4dbd3;}
 
-h2 {
-  font-size: 1.6rem;
-  margin-top: 2rem;
-  margin-bottom: 0.75rem;
-  color: #234b85;
-}
+h2 {font-size: 1.6rem; margin-top: 2rem; margin-bottom: 0.75rem; color: #000000}
+ul {list-style-type:none}
 
 .filters button.on {
   font-weight: bold;
@@ -42,8 +28,12 @@ h2 {
   margin: 0;
 }
 
-.game-row {display: flex; align-items: center; justify-content: center; gap: 5px}
+.game-row {display: flex; align-items: center; justify-content: center; gap: 4px}
 
 .cover {width: 300px;transition: opacity 0.5s ease;}
 
 .cover:hover {opacity: 0;}
+
+.padding {padding: 18px 0; background-color:rgb(224, 159, 159); width: 103%; box-sizing: border-box; border-radius: 12px; min-height: 200px;}
+.padding2 {padding: 18px 0; background-color:rgb(159, 189, 224); width: 100%; box-sizing: border-box; border-radius: 12px; min-height: 200px;}
+.padding3 {padding: 10px 0; background-color:plum; width: 100%;box-sizing: border-box; border-radius: 12px;}
