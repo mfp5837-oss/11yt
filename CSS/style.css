@@ -40,6 +40,8 @@ ul {padding: 10px 0; background-color:plum; width: 100%;box-sizing: border-box; 
 .site-footer{display: flex; justify-content: center; align-items: center; gap: 10px; flex-wrap: wrap;}
 
 .float{animation: float 1.5s ease-in infinite alternate;}
-.float2{animation: float 2.0s ease-in infinite alternate;}
 @keyframes float{ from{ transform: translateY(0px);} to {transform: translateY(-15px);}}
 @media (prefers-reduced-motion: reduce) {.float{animation: none;}}
+
+.float2{animation: float 2.0s ease-in infinite alternate;}
+@keyframes float2{from {transform: translateY(0px);} to {transform: translateY(-10px);}}
