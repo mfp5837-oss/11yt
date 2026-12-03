@@ -15,10 +15,7 @@ ul {padding: 10px 0; background-color:plum; width: 20%;box-sizing: border-box; b
   font-weight: bold;
   text-decoration: underline;
 }
-.topic img {
-  max-width: 14rem;
-  margin: 0.5rem;
-}
+.topic img {max-width: 55%; margin: 1%; border: 7px; border-style: solid; border-color: aquamarine;}
 
 .topic .row {
   display: flex;
