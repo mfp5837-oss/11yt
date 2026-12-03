@@ -1,9 +1,15 @@
 body {margin: 0; padding: 2rem; font-family:sans-serif; background: #ed9d35; color: #222; line-height: 1.6; text-align: center;}
 
+.navb {gap: 50px;}
+a:link{color:white}
+a:visited {color: pink;}
+a:hover{color:aqua}
+
 h1 {font-size: 2.2rem; margin-bottom: 1rem; color: #e4dbd3;}
 
 h2 {font-size: 1.6rem; margin-top: 2rem; margin-bottom: 0.75rem; color: #000000}
-ul {padding: 10px 0; background-color:plum; width: 100%;box-sizing: border-box; border-radius: 12px; list-style-type:none}
+
+ul {padding: 10px 0; background-color:plum; width: 20%;box-sizing: border-box; border-radius: 12px; list-style-type:none; margin: 0 auto;}
 
 .filters button.on {
   font-weight: bold;
@@ -34,14 +40,13 @@ ul {padding: 10px 0; background-color:plum; width: 100%;box-sizing: border-box; 
 
 .cover:hover {opacity: 0;}
 
-.padding {padding: 18px 0; background-color:rgb(224, 159, 159); width: 100%; box-sizing: border-box; border-radius: 12px; min-height: 200px;}
-.padding2 {padding: 18px 0; background-color:rgb(159, 189, 224); width: 100%; box-sizing: border-box; border-radius: 12px; min-height: 200px;}
+.padding {padding: 18px 0; background-color:rgb(211, 124, 124); width: 100%; box-sizing: border-box; border-radius: 12px; min-height: 200px;}
+.padding2 {padding: 18px 0; background-color:rgb(141, 184, 234); width: 100%; box-sizing: border-box; border-radius: 12px; min-height: 200px;}
 
 .site-footer{display: flex; justify-content: center; align-items: center; gap: 10px; flex-wrap: wrap; color: white;}
 
 .float{animation: float 1.5s ease-in infinite alternate;}
 @keyframes float{ from{ transform: translateY(0px);} to {transform: translateY(-15px);}}
-
 
 .float2{animation: float 2.0s ease-in infinite alternate;}
 @keyframes float2{from {transform: translateY(0px);} to {transform: translateY(-10px);}}
