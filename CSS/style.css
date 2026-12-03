@@ -9,6 +9,8 @@ h1 {font-size: 2.2rem; margin-bottom: 1rem; color: #e4dbd3;}
 
 h2 {font-size: 1.6rem; margin-top: 2rem; margin-bottom: 0.75rem; color: #000000}
 
+.text-size{font-size: large;}
+
 ul {padding: 10px 0; background-color:plum; width: 20%;box-sizing: border-box; border-radius: 12px; list-style-type:none; margin: 0 auto;}
 
 .filters button.on {
@@ -34,7 +36,6 @@ ul {padding: 10px 0; background-color:plum; width: 20%;box-sizing: border-box; b
 .game-row {display: flex; align-items: center; justify-content: center; gap: 4px}
 
 .cover {width: 300px;transition: opacity 0.5s ease;}
-
 .cover:hover {opacity: 0;}
 
 .padding {padding: 18px 0; background-color:rgb(211, 124, 124); width: 100%; box-sizing: border-box; border-radius: 12px; min-height: 200px;}
