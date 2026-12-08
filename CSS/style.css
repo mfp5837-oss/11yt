@@ -17,7 +17,7 @@ ul {padding: 10px 0; background-color:#9e619e; width: 20%;box-sizing: border-box
   font-weight: bold;
   text-decoration: underline;
 }
-.topic img {max-width: 55%; margin: 1%; border: 7px; border-style: solid; border-color: rgb(255, 127, 197);}
+.topic img {max-width: 55%; margin: 1%; border: 7px; border-style: solid; border-color: rgb(240, 217, 230);}
 
 .topic .row {
   display: flex;
@@ -38,7 +38,7 @@ ul {padding: 10px 0; background-color:#9e619e; width: 20%;box-sizing: border-box
 .cover {width: 300px;transition: opacity 0.5s ease;}
 .cover:hover {opacity: 0;}
 
-.padding {padding: 18px 0; background-color: #5ca707; width: 100%; box-sizing: border-box; border-radius: 12px; min-height: 200px;}
+.padding {padding: 18px 0; background-color: #be82ad; width: 100%; box-sizing: border-box; border-radius: 12px; min-height: 200px;}
 .padding2 {padding: 18px 0; background-color: #6d98ca; width: 100%; box-sizing: border-box; border-radius: 12px; min-height: 200px;}
 
 .site-footer{display: flex; justify-content: center; align-items: center; gap: 10px; flex-wrap: wrap; color: white;}
