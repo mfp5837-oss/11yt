@@ -13,25 +13,10 @@ h2 {font-size: 1.6rem; margin-top: 2rem; margin-bottom: 0.75rem; color: #000000}
 
 ul {padding: 10px 0; background-color:#9e619e; width: 20%;box-sizing: border-box; border-radius: 12px; list-style-type:none; margin: 0 auto;}
 
-.filters button.on {
-  font-weight: bold;
-  text-decoration: underline;
-}
 .topic img {max-width: 55%; margin: 1%; border: 7px; border-style: solid; border-color: rgb(240, 217, 230);}
 
-.topic .row {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 1rem;
-}
-.topic figure {
-  margin: 0;
-  max-width: 14rem;
-}
-.topic figure img {
-  width: 100%;
-  margin: 0;
-}
+.game-row2{display: grid; place-items: center;}
+.game-row2 img {grid-area: 1 / 1;}
 
 .game-row {display: flex; align-items: center; justify-content: center; gap: 4px}
 
