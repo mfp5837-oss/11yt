@@ -9,7 +9,7 @@ h1 {font-size: 2.2rem; margin-bottom: 1rem; color: white;}
 
 h2 {font-size: 1.6rem; margin-top: 2rem; margin-bottom: 0.75rem; color: #000000}
 
-.text-size{font-size: large;}
+.text-size{font-size: x-large;}
 
 ul {padding: 10px 0; background-color:#9e619e; width: 20%;box-sizing: border-box; border-radius: 12px; list-style-type:none; margin: 0 auto;}
 
@@ -17,6 +17,8 @@ ul {padding: 10px 0; background-color:#9e619e; width: 20%;box-sizing: border-box
 
 .game-row2{display: grid; place-items: center;}
 .game-row2 img {grid-area: 1 / 1;}
+
+
 
 .game-row {display: flex; align-items: center; justify-content: center; gap: 4px}
 
