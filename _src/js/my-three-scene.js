@@ -1,11 +1,13 @@
-import { convertToTexture } from "three/tsl";
-import "./style.css";
+//import { convertToTexture } from "three/tsl";
+import "../CSS/style.css";
 import * as THREE from "three";
 
 const geometry = new THREE.BoxGeometry(10, 10, 10);
 const material = new THREE.MeshBasicMaterial({ color: 0x03fcc2 });
 const cube = new THREE.Mesh(geometry, material);
-const clickSound = new Audio("images/game.mp3");
+/* const clickSound = new Audio("images/game.mp3"); */
+/* ebb: I don't see this mp3 audio file in your repo, and three.js won't build if
+it can't find it, so I've commented it out for now.  */
 
 const scene = new THREE.Scene();
 const camera = new THREE.PerspectiveCamera(
@@ -28,11 +30,12 @@ window.addEventListener("click", (event) => {
   raycaster.setFromCamera(mouse, camera);
 
   const intersects = raycaster.intersectObjects([cube]);
-
-  if (intersects.length > 0) {
-    clickSound.currentTime = 0;
-    clickSound.play();
-  }
+  /* ebb: The next part relies on clickSound, so I'm commenting it out for now til
+you add the mp3 file you need! */
+  // if (intersects.length > 0) {
+  //   clickSound.currentTime = 0;
+  //   clickSound.play();
+  // }
 });
 
 const xMaterial = new THREE.MeshBasicMaterial({ color: 0xdb0f94 });
@@ -70,6 +73,9 @@ scene.add(torus);
 
 const textureLoader = new THREE.TextureLoader();
 const bgTexture = textureLoader.load("images/ocean.jpg");
+/* ebb: Above, you were using an ocean.jpg image as background for your scene
+but it's not in your img/ directory for the three.js site. Put this back and fix the
+paths when it's properly in place! */
 scene.background = bgTexture;
 
 function animate() {
