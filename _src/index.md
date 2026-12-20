@@ -6,11 +6,11 @@ layout: base.njk
 
 # Hello!
 ## Hey guys!
-Welcome to my site.  
+Welcome to my site.
 This page was made with **Eleventy** and written in Markdown.
 
-[Go to Introduction](guide.html) 
-[Here is my threejs](./three/index.html)
+[Go to Introduction](guide.html)
+[Here is my threejs](./three.html)
 
 <is-land on:visible>
 
@@ -28,28 +28,6 @@ This page was made with **Eleventy** and written in Markdown.
 
 </is-land>
 
-<strong>Page last updated:</strong>
-{% if gitLastCommit %}
-  <time class="fmt-date" datetime="{{ gitLastCommit }}">{{ gitLastCommit }}</time>
-{% else %}
-  <em>not yet committed</em>
-{% endif %}
-&middot;
-<strong>Site last built:</strong>
-<time class="fmt-date" datetime="{{ build.timestamp }}">{{ build.timestamp }}</time>
 
-<is-land on:visible>
-  <template data-island>
-    <script type="module">
-      const fmt = new Intl.DateTimeFormat(undefined, {
-        dateStyle: "medium",
-        timeStyle: "short"
-      });
-      document.querySelectorAll("time.fmt-date").forEach((el) => {
-        el.textContent = fmt.format(new Date(el.getAttribute("datetime")));
-      });
-    </script>
-  </template>
-</is-land>
 
 
